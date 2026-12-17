@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ar-dni-validation-claim-audit"
+version = "0.1.0"
+description = "Audit Argentina DNI documentation against Python source evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+ar-dni-validation-claim-audit = "ar_dni_validation_claim_audit.audit:main"
+
+[project.urls]
+Homepage = "https://github.com/hahahahahahahahah6/ar-dni-validation-claim-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
